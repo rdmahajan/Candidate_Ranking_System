@@ -9,6 +9,5 @@ wheels/
 # Virtual environments
 .venv
 
-# data & outputs file
+# data
 data/
-outputs/
